@@ -1,0 +1,52 @@
+* {
+  background-color: #e3e2df;
+}
+
+a {
+  color: #ee4c7c;
+}
+
+a:hover {
+  background-color: #5d001e;
+}
+
+#navbar {
+  border-style: solid;
+  border-width: 5px;
+  border-color: #9a1760;
+  height: 100%;
+  top: -5px;
+  left: -5px;
+  padding: 5px;
+  text-align: center;
+  color: #9a1760;
+}
+
+@media (min-width: 480px) {
+  #navbar {
+    position: fixed;
+  }
+}
+
+main {
+  margin-left: 220px;
+  color: #ee4c7c
+}
+
+main header {
+  font-size: 20px;
+  background-color: #ee4c7c;
+  border-style: dashed;
+  border-width: 2px;
+  border-color: #ee4c7c;
+  color: white;
+}
+
+code {
+  background-color: #ee4c7c;
+  border-style: dashed;
+  border-width: 2px;
+  border-color: #ee4c7c;
+  padding: 5px;
+  color: white;
+}
